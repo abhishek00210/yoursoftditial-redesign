@@ -39,14 +39,14 @@ export function SiteHeader() {
         <div className="flex flex-col md:flex-row items-center gap-2 md:gap-4">
           <a href="mailto:info@yoursoftdigital.ca" className="flex items-center gap-1 hover:underline">
             {/* Blue mail icon */}
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="#2563eb" xmlns="http://www.w3.org/2000/svg">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#3f5c82" xmlns="http://www.w3.org/2000/svg">
               <path d="M2 6.5A2.5 2.5 0 0 1 4.5 4h15A2.5 2.5 0 0 1 22 6.5v11A2.5 2.5 0 0 1 19.5 20h-15A2.5 2.5 0 0 1 2 17.5v-11Zm2.5-.5a.5.5 0 0 0-.5.5v.379l8 5.333 8-5.333V6.5a.5.5 0 0 0-.5-.5h-15Zm16 2.618-7.646 5.096a1.5 1.5 0 0 1-1.708 0L2.5 8.618V17.5a.5.5 0 0 0 .5.5h15a.5.5 0 0 0 .5-.5V8.618Z"/>
             </svg>
             info@yoursoftdigital.ca
           </a>
           <span className="flex items-center gap-1">
             {/* Pin location icon */}
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="#2563eb" xmlns="http://www.w3.org/2000/svg">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#3f5c82" xmlns="http://www.w3.org/2000/svg">
               <path d="M12 2C7.58 2 4 5.58 4 10c0 5.25 7.11 11.54 7.42 11.78a1 1 0 0 0 1.16 0C12.89 21.54 20 15.25 20 10c0-4.42-3.58-8-8-8Zm0 17.88C10.06 18.06 6 13.97 6 10a6 6 0 1 1 12 0c0 3.97-4.06 8.06-6 9.88ZM12 7a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm0 4a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"/>
             </svg>
             Surrey, BC, Canada, YourSoft Digital.
